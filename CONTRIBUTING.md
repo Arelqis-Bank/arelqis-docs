@@ -1,5 +1,5 @@
 # Contributing to Arelqis Bank
-
+# TESTE
 ## 1. Scope
 
 This document describes the contribution workflow for the Arelqis Bank repositories. It applies to maintainers and anyone who is granted permission to contribute.
